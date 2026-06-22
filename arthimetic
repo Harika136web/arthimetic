@@ -1,0 +1,47 @@
+# Rectangle area and perimeter
+length = 10
+width = 5
+
+area = length * width
+perimeter = 2 * (length + width)
+
+print("Area =", area)
+print("Perimeter =", perimeter)
+
+# Comparison operators
+a = 15
+b = 20
+
+if a > b:
+    print(a, "is greater")
+elif a < b:
+    print(a, "is smaller")
+else:
+    print("Both are equal")
+
+# Logical operators
+num = 25
+
+if num >= 10 and num <= 50:
+    print("Number is between 10 and 50")
+
+# Assignment operators
+x = 10
+x += 5
+print("After += :", x)
+
+x *= 2
+print("After *= :", x)
+
+# Identity operators
+list1 = [1, 2, 3]
+list2 = list1
+
+print("list1 is list2 :", list1 is list2)
+print("list1 is not list2 :", list1 is not list2)
+
+# Membership operators
+fruits = ["apple", "banana", "mango"]
+
+print("banana in fruits :", "banana" in fruits)
+print("grapes not in fruits :", "grapes" not in fruits)
